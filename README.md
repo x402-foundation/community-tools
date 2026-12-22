@@ -29,9 +29,9 @@ Members of `@x402-foundation/dev-tools` and `@x402-foundation/core` approve the 
 
 ## Updating or removing a listing
 
-Open an [update request](../../issues/new?template=update.yml) to change a listing, to say that something in it is outdated or wrong, or to ask for its removal. A maintainer makes the change.
+A listing is one file in `tools/`. To change it, open a pull request that edits that file; to remove it, one that deletes it. The same checks run on the pull request and show what still needs to change.
 
-A listing is one file in `tools/`, so you can also open a pull request that edits that file, or one that deletes it. The same checks run on the pull request.
+If you do not maintain the tool and something in its listing is outdated or wrong, [tell the maintainers](../../issues/new?template=outdated.yml).
 
 ## Layout
 
@@ -46,7 +46,7 @@ A listing is one file in `tools/`, so you can also open a pull request that edit
 
 ## Labels
 
-The workflows rely on the labels `listing-request`, `meets-criteria`, `needs-changes` and `listing-check-failed`. The update form adds `listing-update`, which no workflow acts on.
+The workflows rely on the labels `listing-request`, `meets-criteria`, `needs-changes` and `listing-check-failed`. The form for outdated listings adds `listing-outdated`, which no workflow acts on.
 
 ## Running the checks locally
 

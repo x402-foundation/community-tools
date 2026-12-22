@@ -15,7 +15,7 @@ it stayed failing, or that its author closed.
 import json
 import os
 
-from gh import ROOT, declined_by_maintainer, gh, repo, upsert_comment
+from gh import ROOT, declined_by_maintainer, gh, upsert_comment
 
 RESULT = "<!-- listing-check -->"
 DECLINED_MARKER = "<!-- declined -->"
@@ -42,9 +42,8 @@ def main():
 
     listed = listing_for(os.environ["ISSUE_URL"])
     if listed:
-        upsert_comment(issue, RESULT, "This request is already listed. To change the listing, open an "
-                                      f"[update request](https://github.com/{repo()}/issues/new?template=update.yml) "
-                                      f"or a pull request that edits `tools/{listed}.json`.")
+        upsert_comment(issue, RESULT, "This request is already listed. To change the listing, open a pull request "
+                                      f"that edits `tools/{listed}.json`.")
         if is_open:
             gh("issue", "close", issue)
         print("proceed=false")
