@@ -18,7 +18,7 @@ import os
 import pathlib
 import sys
 
-from gh import ROOT, close_pull_requests, find_comment, head_commit, mentions, open_issues, open_pull_requests, run, run_checks
+from gh import ROOT, close_pull_requests, find_comment, head_commit, mentions, open_issues, open_pull_requests, repo, run, run_checks
 
 GRACE_DAYS = int(os.environ.get("GRACE_DAYS", "30"))
 RUN_INTERVAL_DAYS = int(os.environ.get("RUN_INTERVAL_DAYS", "7"))
@@ -44,7 +44,8 @@ def notice_body(entry_id, entry, problems):
         f"{people + ': ' if people else ''}if this is not resolved within {GRACE_DAYS} days, the listing is removed.\n\n"
         "**What to do**\n"
         "- If the cause is outside this repository (a dead link, a missing license, an archived repository), fix it there.\n"
-        f"- If the listing itself has to change, open a pull request that edits `tools/{entry_id}.json`.\n"
+        f"- If the listing itself has to change, open an [update request](https://github.com/{repo()}/issues/new?template=update.yml) "
+        f"or a pull request that edits `tools/{entry_id}.json`.\n"
         "- Then comment `/check` here to run the check again. The requester, the listing's contacts and maintainers can do that; "
         "anyone else can leave a comment for a maintainer. This notice closes as soon as the listing passes.\n\n"
         f"Original request: {entry.get('request', 'unknown')}"

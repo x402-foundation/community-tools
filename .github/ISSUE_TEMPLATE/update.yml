@@ -1,0 +1,48 @@
+name: Update a listing
+description: Change the details of a listed tool or facilitator, say that something is outdated or wrong, or ask for its removal
+title: "Update: "
+labels: ["listing-update"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A maintainer reads this and changes the listing. If you prefer, you can instead open a pull request that edits the listing's file in `tools/`.
+
+        For a bug in the x402 SDKs, open an issue in [x402-foundation/x402](https://github.com/x402-foundation/x402/issues/new/choose).
+  - type: input
+    id: listing
+    attributes:
+      label: Listing
+      description: The name shown in the docs, or the file in `tools/`.
+      placeholder: x402-rs
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What should happen
+      options:
+        - Change details
+        - Something is outdated or wrong
+        - Remove the listing
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Details
+      description: What should change, or what is outdated or wrong. For a change that has not happened yet, such as a new link, say when it takes effect.
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Link
+      description: A page that shows the change or the problem, if there is one.
+  - type: input
+    id: relation
+    attributes:
+      label: Your relation to the project
+      placeholder: Maintainer, employee, user, none
+    validations:
+      required: true

@@ -6,3 +6,6 @@ contact_links:
   - name: Hosted services and APIs
     url: https://docs.x402.org/extensions/bazaar
     about: A service that is paid for over x402 is not a developer tool. Publish it through the Bazaar instead.
+  - name: Bugs in the x402 SDKs
+    url: https://github.com/x402-foundation/x402/issues/new/choose
+    about: This repository only holds the listings. Report SDK and protocol bugs in the x402 repository.
