@@ -23,6 +23,10 @@ An issue in this repository names the failed criterion and mentions the requeste
 
 A maintainer declines a request by closing its issue. A request closed by a maintainer is not checked again, and `/check` does not reopen it. It stays declined until a maintainer reopens it.
 
+## Approving a listing
+
+Members of `@x402-foundation/dev-tools` and `@x402-foundation/core` approve the pull requests that add or change listings. Nobody approves a listing they requested or for a tool they work on; another member reviews it. A member who does may lose the permission to approve listings.
+
 ## Updating or removing a listing
 
 A listing is one file in `tools/`. To change it, open a pull request that edits that file; to remove it, one that deletes it. The same checks run on the pull request.
