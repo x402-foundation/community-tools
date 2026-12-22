@@ -1,4 +1,4 @@
-# awesome-x402-tools
+# community-tools
 
 The source of the third-party SDKs, extensions, utilities and facilitators listed in the [x402 documentation](https://docs.x402.org/dev-tools/overview).
 
