@@ -1,0 +1,29 @@
+{
+  "id": "dizzy-control-plane",
+  "name": "Dizzy Control Plane",
+  "table": "utilities",
+  "url": "https://github.com/Simultech369/Dizzy-the-Polymath/tree/main/packages/dizzy-control-plane",
+  "description": "Zero-dependency x402 v2 client payment guard, spend cap circuit breaker, and runaway loop watchdog for Node.js agents.",
+  "languages": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "repository": "https://github.com/Simultech369/Dizzy-the-Polymath",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Simultech369/Dizzy-the-Polymath"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/@simultech369/dizzy-control-plane"
+    }
+  ],
+  "evidence": {
+    "path": "packages/dizzy-control-plane/src/x402_guard.mjs",
+    "pattern": "decodePaymentRequiredHeader"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/19",
+  "requested_by": "Simultech369"
+}
