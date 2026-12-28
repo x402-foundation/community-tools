@@ -1,0 +1,28 @@
+{
+  "id": "frijolito-delivery-receipt-checker",
+  "name": "Frijolito Delivery Receipt Checker",
+  "table": "interoperable-extensions",
+  "url": "https://frijolito.app/x402",
+  "description": "Verifies x402 delivery receipts (draft v0.2.1) from any issuer: signatures, key directory, settlement match and response hash",
+  "languages": [
+    "TypeScript"
+  ],
+  "repository": "https://github.com/slyaidevelop/frijolito-skills",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/slyaidevelop/frijolito-skills"
+    },
+    {
+      "label": "Online checker",
+      "url": "https://frijolito.app/check-receipt.html"
+    }
+  ],
+  "evidence": {
+    "path": "x402/verify-delivery-receipt.ts",
+    "pattern": "s.extensions?.['offer-receipt']?.info?.receipt?.signature"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/21",
+  "requested_by": "slyaidevelop"
+}
