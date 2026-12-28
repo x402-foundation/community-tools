@@ -345,8 +345,10 @@ def check_repository(entry):
         branch = urllib.parse.quote(repo["default_branch"], safe="")
         file_path = urllib.parse.quote(evidence["path"], safe="/")
         status, content = http(f"https://raw.githubusercontent.com/{owner}/{name}/{branch}/{file_path}")
-        if status != 200 or evidence["pattern"] not in content.decode("utf-8", "replace"):
-            problems.append(("integration", "the cited file no longer contains the cited code"))
+        if status != 200:
+            problems.append(("integration", "the cited file could not be read; check that the path exists on the repository's default branch"))
+        elif evidence["pattern"] not in content.decode("utf-8", "replace"):
+            problems.append(("integration", "the cited file does not contain the cited text"))
     return problems
 
 

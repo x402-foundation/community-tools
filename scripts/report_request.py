@@ -15,7 +15,8 @@ from gh import close_pull_requests, commit_file, open_pull_requests, run, run_ch
 
 MARKER = "<!-- listing-check -->"
 CRITERIA = "[listing criteria](../blob/main/CRITERIA.md)"
-RETRY = "To run the check again, edit the issue, or comment `/check` if you fixed something outside of it."
+RETRY = ("To run the check again, edit the issue, or comment `/check` if you fixed something outside of it. "
+         "The result appears here: this comment is updated after every check.")
 
 
 def read_findings(result_file):
