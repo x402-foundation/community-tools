@@ -1,0 +1,28 @@
+{
+  "id": "x402-elixir",
+  "name": "x402 (Elixir)",
+  "table": "sdks",
+  "url": "https://hexdocs.pm/x402",
+  "description": "Elixir SDK: client, Plug payment gate, facilitator client and server, local EVM and Solana verification",
+  "languages": [
+    "Elixir"
+  ],
+  "repository": "https://github.com/cardotrejos/x402",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/cardotrejos/x402"
+    },
+    {
+      "label": "Hex",
+      "url": "https://hex.pm/packages/x402"
+    }
+  ],
+  "evidence": {
+    "path": "lib/x402.ex",
+    "pattern": "defdelegate encode_payment_required(payload), to: PaymentRequired, as: :encode"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/15",
+  "requested_by": "cardotrejos"
+}
