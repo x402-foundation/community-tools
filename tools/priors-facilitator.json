@@ -1,0 +1,11 @@
+{
+  "id": "priors-facilitator",
+  "name": "Priors Facilitator",
+  "table": "facilitators",
+  "url": "https://x402.priors.trade",
+  "description": "x402 v1 and v2 facilitator for Robinhood Chain (`eip155:4663`), settling USDG with EIP-3009; needs an API key, which merchants create themselves",
+  "supported_url": "https://facilitator.priors.trade/supported",
+  "api_docs_url": "https://github.com/priors-agents/priors/blob/main/docs/FLOAT.md#the-facilitator",
+  "request": "https://github.com/x402-foundation/community-tools/issues/17",
+  "requested_by": "priors-agents"
+}
