@@ -18,6 +18,7 @@
     }
   ],
   "repository": "https://github.com/BackTrackCo/x402r-sdk",
-  "request": "https://github.com/x402-foundation/x402/pull/2474",
+  "request": "https://github.com/x402-foundation/x402/pull/994",
+  "requested_by": "vraspar",
   "migrated": true
 }

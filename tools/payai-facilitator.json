@@ -4,6 +4,7 @@
   "table": "facilitators",
   "url": "https://facilitator.payai.network",
   "description": "Production-grade multi-network facilitator supporting all tokens. No API keys required",
-  "request": "https://github.com/x402-foundation/x402/pull/2474",
+  "request": "https://github.com/x402-foundation/x402/pull/210",
+  "requested_by": "notorious-d-e-v",
   "migrated": true
 }
