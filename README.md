@@ -13,7 +13,7 @@ Every tool passes the same criteria. There is no ranking between listed tools.
 
 ## If a listing stops meeting the criteria
 
-An issue in this repository names the failed criterion and mentions the requester and the contacts given in the request. A reminder follows before the removal is due, and after 30 days a pull request that removes the listing is opened.
+An issue in this repository names the failed criterion and mentions the requester and the contacts given in the request. A reminder follows before the removal is due, and after 14 days a pull request that removes the listing is opened.
 
 - If the cause is outside this repository, such as a dead link or a missing license, fix it there.
 - If the listing itself has to change, update it as described below.
