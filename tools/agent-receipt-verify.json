@@ -1,0 +1,28 @@
+{
+  "id": "agent-receipt-verify",
+  "name": "agent-receipt-verify",
+  "table": "interoperable-extensions",
+  "url": "https://github.com/holistis/agent-receipt-verify",
+  "description": "Command line and MCP tool that checks x402 endpoint conformance before an agent pays, and links the receipt to its settlement (draft format).",
+  "languages": [
+    "JavaScript"
+  ],
+  "repository": "https://github.com/holistis/agent-receipt-verify",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/holistis/agent-receipt-verify"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/agent-receipt-verify"
+    }
+  ],
+  "evidence": {
+    "path": "src/x402-conformance-check.mjs",
+    "pattern": "no offer-receipt in extensions"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/45",
+  "requested_by": "holistis"
+}
