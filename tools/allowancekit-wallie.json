@@ -1,0 +1,32 @@
+{
+  "id": "allowancekit-wallie",
+  "name": "AllowanceKit (Wallie)",
+  "table": "utilities",
+  "url": "https://www.onewallie.com",
+  "description": "Client-side x402 spending allowances, velocity circuit breakers, host allowlists, kill switch, and stdio MCP server for Base and Solana.",
+  "languages": [
+    "TypeScript"
+  ],
+  "repository": "https://github.com/fskroes/AllowanceKit",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/fskroes/AllowanceKit"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/allowance-kit"
+    },
+    {
+      "label": "MCP",
+      "url": "https://www.npmjs.com/package/wallie-mcp"
+    }
+  ],
+  "evidence": {
+    "path": "src/payer.ts",
+    "pattern": "const paymentHeaderName = isV2 ? \"PAYMENT-SIGNATURE\" : \"X-PAYMENT\";"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/84",
+  "requested_by": "fskroes"
+}
