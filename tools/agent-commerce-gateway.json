@@ -1,0 +1,28 @@
+{
+  "id": "agent-commerce-gateway",
+  "name": "Agent Commerce Gateway",
+  "table": "sdks",
+  "url": "https://acg.devlab.group",
+  "description": "Self-hosted, non-custodial gateway that puts x402 payments in front of an existing HTTP API, over HTTP or MCP",
+  "languages": [
+    "TypeScript"
+  ],
+  "repository": "https://github.com/devlab-group/agent-commerce",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/devlab-group/agent-commerce"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/@devlab.group/agent-commerce"
+    }
+  ],
+  "evidence": {
+    "path": "src/payments/x402/facilitator.ts",
+    "pattern": "HTTPFacilitatorClient"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/52",
+  "requested_by": "SergeevDmitry"
+}
