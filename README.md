@@ -21,7 +21,7 @@ An issue in this repository names the failed criterion and mentions the requeste
 
 ## Declining a request
 
-A maintainer declines a request by closing its issue. A request closed by a maintainer is not checked again, and `/check` does not reopen it. It stays declined until a maintainer reopens it.
+A maintainer declines a request by saying on its issue which criterion it does not meet and closing the issue. The workflow then closes the pull request. A request closed by a maintainer is not checked again, and `/check` does not reopen it. It stays declined until a maintainer reopens it.
 
 ## Approving a listing
 
@@ -37,7 +37,7 @@ The workflow cannot judge everything. Before approving, take a short look at the
 
 This is not a code review. If you notice a security problem anyway, tell the owner in private, not in the request.
 
-To decline a request, say which criterion it does not meet, close its issue, and close its pull request too.
+To approve a request, approve and merge its pull request; that closes the request. To decline it, close the request, not the pull request.
 
 ## Updating or removing a listing
 
