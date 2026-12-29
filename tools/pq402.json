@@ -1,0 +1,33 @@
+{
+  "id": "pq402",
+  "name": "PQ402",
+  "table": "sdks",
+  "url": "https://pq402.com/docs",
+  "description": "Solana SDK for HTTP 402 payments that uses x402 v2 message shapes with its own networks and body-carried payments, so standard x402 clients cannot pay it; includes ML-DSA-44 payments on Solana's test network and offline checks of ML-DSA-65 receipts.",
+  "languages": [
+    "TypeScript",
+    "Rust"
+  ],
+  "repository": "https://github.com/pq402/pq402",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/pq402/pq402"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/@pq402xyz/sdk"
+    },
+    {
+      "label": "crates.io",
+      "url": "https://crates.io/crates/pq402-wire"
+    }
+  ],
+  "evidence": {
+    "path": "packages/sdk/src/middleware/paywall.ts",
+    "pattern": "x402Version: X402_VERSION"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/23",
+  "requested_by": "pq402-core"
+}
