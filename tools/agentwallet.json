@@ -1,0 +1,28 @@
+{
+  "id": "agentwallet",
+  "name": "AgentWallet",
+  "table": "interoperable-extensions",
+  "url": "https://hifriendbot.com/wallet/",
+  "description": "MCP server that lets agents pay x402 endpoints on EVM chains, signing with a local key under per-payment caps",
+  "languages": [
+    "TypeScript"
+  ],
+  "repository": "https://github.com/hifriendbot/agentwallet-mcp",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/hifriendbot/agentwallet-mcp"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/agentwallet-mcp"
+    }
+  ],
+  "evidence": {
+    "path": "src/x402-eip3009.ts",
+    "pattern": "out.extensions = ext"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/88",
+  "requested_by": "hifriendbot"
+}
