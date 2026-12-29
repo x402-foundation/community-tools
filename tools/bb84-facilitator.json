@@ -1,0 +1,11 @@
+{
+  "id": "bb84-facilitator",
+  "name": "bb84 Facilitator",
+  "table": "facilitators",
+  "url": "https://bb84.com/developers#x402",
+  "description": "Public facilitator for USDC and EURC payments on the bb84 chain (eip155:42069000, an Ethereum L2) using the bb84-prepaid scheme, a client-submitted payment proof in which the payer sends the transfer and presents its transaction hash, because bb84 accounts are hash-chain accounts without ECDSA keys; requires no API key.",
+  "supported_url": "https://bb84.com/api/x402/supported",
+  "api_docs_url": "https://bb84.com/developers#x402",
+  "request": "https://github.com/x402-foundation/community-tools/issues/78",
+  "requested_by": "mysteryxteo"
+}
