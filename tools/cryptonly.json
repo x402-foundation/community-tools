@@ -1,0 +1,11 @@
+{
+  "id": "cryptonly",
+  "name": "Cryptonly",
+  "table": "facilitators",
+  "url": "https://cryptonly.net/products/x402/",
+  "description": "Hosted facilitator that verifies and settles x402 v2 exact payments in USDC and EURC on Base and USDC and USDT on Solana, screens payer and payee, and pays network fees; requires an API key and, in production, business verification.",
+  "supported_url": "https://api.cryptonly.net/x402/supported",
+  "api_docs_url": "https://docs.cryptonly.net/api-reference/openapi/operations/x402verify/",
+  "request": "https://github.com/x402-foundation/community-tools/issues/71",
+  "requested_by": "cryptonly-lib"
+}
