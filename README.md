@@ -37,7 +37,7 @@ The workflow cannot judge everything. Before approving, take a short look at the
 
 This is not a code review. If you notice a security problem anyway, tell the owner in private, not in the request.
 
-To approve a request, approve and merge its pull request; that closes the request. To decline it, close the request, not the pull request.
+To approve a request, approve and merge its pull request; that closes the request. To decline it, say why on the request and close it. Closing the pull request without merging it also closes the request, but then the requester has to look for the reason.
 
 ## Updating or removing a listing
 
