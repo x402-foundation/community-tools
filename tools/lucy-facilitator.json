@@ -1,0 +1,11 @@
+{
+  "id": "lucy-facilitator",
+  "name": "Lucy Facilitator",
+  "table": "facilitators",
+  "url": "https://facilitator.lucymade.com",
+  "description": "Public x402 v2 facilitator for exact USDC payments on Base, Arbitrum and HyperEVM that requires no sign-up or API key and screens the payer and payTo addresses against the Chainalysis sanctions oracle.",
+  "supported_url": "https://facilitator.lucymade.com/supported",
+  "api_docs_url": "https://facilitator.lucymade.com/?lang=en#start",
+  "request": "https://github.com/x402-foundation/community-tools/issues/36",
+  "requested_by": "lucymade"
+}
