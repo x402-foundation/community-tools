@@ -2,8 +2,8 @@
   "id": "x402aff",
   "name": "x402aff",
   "table": "interoperable-extensions",
-  "url": "https://github.com/MiroShark/x402aff",
-  "description": "Affiliate builder-code revenue splits",
+  "url": "https://github.com/aeonfun/x402aff",
+  "description": "Splits x402 payments between the seller and the referring builder using builder codes; works only on Base mainnet with the CDP facilitator",
   "languages": [
     "Python",
     "TypeScript"
@@ -11,7 +11,7 @@
   "links": [
     {
       "label": "GitHub",
-      "url": "https://github.com/MiroShark/x402aff"
+      "url": "https://github.com/aeonfun/x402aff"
     },
     {
       "label": "PyPI",
@@ -22,7 +22,7 @@
       "url": "https://www.npmjs.com/package/x402aff"
     }
   ],
-  "repository": "https://github.com/MiroShark/x402aff",
+  "repository": "https://github.com/aeonfun/x402aff",
   "request": "https://github.com/x402-foundation/x402/pull/3395",
   "requested_by": "aaronjmars",
   "migrated": true
