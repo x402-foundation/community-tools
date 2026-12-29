@@ -1,0 +1,11 @@
+{
+  "id": "agentpay",
+  "name": "AgentPay",
+  "table": "facilitators",
+  "url": "https://x402-agent-pay.com/facilitator/",
+  "description": "AgentPay is a facilitator for exact USDC payments on Base (eip155:8453) and Solana mainnet, speaking x402 v1 and v2, with no API key required.",
+  "supported_url": "https://x402-agent-pay.com/facilitator/supported",
+  "api_docs_url": "https://x402-agent-pay.com/openapi.json",
+  "request": "https://github.com/x402-foundation/community-tools/issues/42",
+  "requested_by": "shawnhvac"
+}
