@@ -25,7 +25,7 @@ A maintainer declines a request by closing its issue. A request closed by a main
 
 ## Approving a listing
 
-Members of `@x402-foundation/dev-tools` and `@x402-foundation/core` approve the pull requests that add or change listings. Nobody approves a listing they requested or for a tool they work on; another member reviews it. A member who does may lose the permission to approve listings.
+Members of `@x402-foundation/community-tools` and `@x402-foundation/core` approve the pull requests that add or change listings. Nobody approves a listing they requested or for a tool they work on; another member reviews it. A member who does may lose the permission to approve listings.
 
 ## Updating or removing a listing
 
