@@ -1,0 +1,28 @@
+{
+  "id": "agora402-x402-guard",
+  "name": "Agora402 x402-guard",
+  "table": "utilities",
+  "url": "https://github.com/luisbanasco-hub/agora402-verify/tree/main/packages/x402-guard",
+  "description": "Client-side payment hook that remembers the payTo, network, asset and price each service asked for, and cancels a payment before it is signed when the payTo changes or the price goes up, with optional per-payment caps.",
+  "languages": [
+    "TypeScript"
+  ],
+  "repository": "https://github.com/luisbanasco-hub/agora402-verify",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/luisbanasco-hub/agora402-verify"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/@agora402/x402-guard"
+    }
+  ],
+  "evidence": {
+    "path": "packages/x402-guard/src/index.ts",
+    "pattern": "export function agora402BeforePayment("
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/69",
+  "requested_by": "luisbanasco-hub"
+}
