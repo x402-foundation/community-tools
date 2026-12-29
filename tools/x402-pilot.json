@@ -1,0 +1,28 @@
+{
+  "id": "x402-pilot",
+  "name": "x402-pilot",
+  "table": "utilities",
+  "url": "https://github.com/DrVelvetFog/x402-pilot",
+  "description": "Claude Code plugin for writing and reviewing x402 code, with bundled x402 specs and a local MCP server that decodes 402 responses, checks settlements and tests facilitators",
+  "languages": [
+    "TypeScript"
+  ],
+  "repository": "https://github.com/DrVelvetFog/x402-pilot",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/DrVelvetFog/x402-pilot"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/@uigstudios/x402-conformance-mcp"
+    }
+  ],
+  "evidence": {
+    "path": "mcp/x402-conformance-mcp/src/tools/decode402.ts",
+    "pattern": "pr.accepts ?? pr.paymentRequirements"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/73",
+  "requested_by": "DrVelvetFog"
+}
