@@ -1,0 +1,28 @@
+{
+  "id": "provian-agent-sdk-x402-signers",
+  "name": "Provian Agent SDK (x402 signers)",
+  "table": "sdks",
+  "url": "https://github.com/LongevityManiac/provian-agent-sdk#x402-signing",
+  "description": "Signs x402 USDC payment authorizations locally on Base and partially signs Solana payment transactions with the agent’s own keys.",
+  "languages": [
+    "TypeScript"
+  ],
+  "repository": "https://github.com/LongevityManiac/provian-agent-sdk",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/LongevityManiac/provian-agent-sdk"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/@provian/agent-sdk"
+    }
+  ],
+  "evidence": {
+    "path": "sdk/src/x402-signer.ts",
+    "pattern": "export async function signX402Payment("
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/47",
+  "requested_by": "LongevityManiac"
+}
