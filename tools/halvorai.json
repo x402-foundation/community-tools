@@ -1,0 +1,37 @@
+{
+  "id": "halvorai",
+  "name": "HalvorAI",
+  "table": "utilities",
+  "url": "https://docs.halvorai.com",
+  "description": "Wraps an x402 client or resource server and signs a record of each payment with the agent, owner and hashed instruction, in an open schema shared with other payment rails",
+  "languages": [
+    "TypeScript",
+    "Python"
+  ],
+  "repository": "https://github.com/halvorAI/ingest-js",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/halvorAI/ingest-js"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/@halvorai/ingest"
+    },
+    {
+      "label": "PyPI",
+      "url": "https://pypi.org/project/halvorai-ingest/"
+    },
+    {
+      "label": "Python source",
+      "url": "https://github.com/halvorAI/ingest-python"
+    }
+  ],
+  "evidence": {
+    "path": "src/x402/client.ts",
+    "pattern": "headerGet(reqHeaders, 'PAYMENT-SIGNATURE')"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/32",
+  "requested_by": "hedge-urk"
+}
