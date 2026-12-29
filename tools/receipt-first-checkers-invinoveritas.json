@@ -1,0 +1,25 @@
+{
+  "id": "receipt-first-checkers-invinoveritas",
+  "name": "receipt-first checkers (invinoveritas)",
+  "table": "utilities",
+  "url": "https://github.com/babyblueviper1/invinoveritas/tree/main/examples/payment-receipt/receipt-first",
+  "description": "Offline checkers in Python and JavaScript that test whether an x402 exact/EIP-3009 payment commits to a receipt signed before the payment (draft format)",
+  "languages": [
+    "Python",
+    "JavaScript"
+  ],
+  "repository": "https://github.com/babyblueviper1/invinoveritas",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/babyblueviper1/invinoveritas"
+    }
+  ],
+  "evidence": {
+    "path": "examples/payment-receipt/receipt-first/check.py",
+    "pattern": "receipt_first_eip3009_nonce"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/38",
+  "requested_by": "babyblueviper1"
+}
