@@ -1,0 +1,11 @@
+{
+  "id": "allotr",
+  "name": "Allotr",
+  "table": "facilitators",
+  "url": "https://allotr.xyz",
+  "description": "Hosted x402 v2 facilitator for USDC payments on Base with the exact scheme; /supported and /verify are open, /settle needs an API key.",
+  "supported_url": "https://facilitator.allotr.xyz/supported",
+  "api_docs_url": "https://allotr.xyz/docs/facilitator-api",
+  "request": "https://github.com/x402-foundation/community-tools/issues/82",
+  "requested_by": "0xAlpErTunga"
+}
