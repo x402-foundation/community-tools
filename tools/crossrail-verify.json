@@ -1,0 +1,28 @@
+{
+  "id": "crossrail-verify",
+  "name": "crossrail-verify",
+  "table": "utilities",
+  "url": "https://crossrailreceipts.com/",
+  "description": "crossrail-verify is an open-source developer tool that checks the Ed25519 signature on signed payment records issued by the paid hosted Cross Rail Receipts service, and those records label x402, Stripe, or Coinbase Business as the rail.",
+  "languages": [
+    "JavaScript"
+  ],
+  "repository": "https://github.com/crossrailreceipts/crossrail-verify",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/crossrailreceipts/crossrail-verify"
+    },
+    {
+      "label": "Release v0.2.1",
+      "url": "https://github.com/crossrailreceipts/crossrail-verify/releases/tag/v0.2.1"
+    }
+  ],
+  "evidence": {
+    "path": "src/canonical.mjs",
+    "pattern": "RAILS = Object.freeze([\"x402\", \"stripe\", \"coinbase\"])"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/86",
+  "requested_by": "crossrailreceipts-bot"
+}
