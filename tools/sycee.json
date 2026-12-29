@@ -1,0 +1,33 @@
+{
+  "id": "sycee",
+  "name": "SYCEE",
+  "table": "utilities",
+  "url": "https://github.com/ruiruii/sycee",
+  "description": "Offline verification of x402 payment attempt identity, pinned-signature trust, settlement evidence and consumption claims on signed receipts.",
+  "languages": [
+    "JavaScript",
+    "Python"
+  ],
+  "repository": "https://github.com/ruiruii/sycee",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/ruiruii/sycee"
+    },
+    {
+      "label": "npm core",
+      "url": "https://www.npmjs.com/package/@sycee/core"
+    },
+    {
+      "label": "npm CLI",
+      "url": "https://www.npmjs.com/package/sycee-verify"
+    }
+  ],
+  "evidence": {
+    "path": "packages/core/src/refusal.mjs",
+    "pattern": "type: 'x402-refusal-claim',"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/40",
+  "requested_by": "ruiruii"
+}
