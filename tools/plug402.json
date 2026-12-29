@@ -1,0 +1,43 @@
+{
+  "id": "plug402",
+  "name": "plug402",
+  "table": "sdks",
+  "url": "https://github.com/samuelsramko/plug402",
+  "description": "x402 client add-ons for existing SDKs (viem, ethers, Solana Kit, httpx, web3.py, alloy, web3j, OkHttp, Ktor), with a shared client-side spend policy and receipts (testnets only)",
+  "languages": [
+    "TypeScript",
+    "Python",
+    "Rust",
+    "Kotlin"
+  ],
+  "repository": "https://github.com/samuelsramko/plug402",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/samuelsramko/plug402"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/plug402"
+    },
+    {
+      "label": "PyPI",
+      "url": "https://pypi.org/project/plug402/"
+    },
+    {
+      "label": "crates.io",
+      "url": "https://crates.io/crates/plug402"
+    },
+    {
+      "label": "Maven Central",
+      "url": "https://central.sonatype.com/namespace/io.github.samuelsramko"
+    }
+  ],
+  "evidence": {
+    "path": "ts/src/fetch.ts",
+    "pattern": "client.onBeforePaymentCreation("
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/34",
+  "requested_by": "samuelsramko"
+}
