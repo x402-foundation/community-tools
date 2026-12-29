@@ -1,0 +1,28 @@
+{
+  "id": "homo-universalis-x402-v2-engine",
+  "name": "Homo Universalis x402 v2 Engine",
+  "table": "sdks",
+  "url": "https://github.com/David-Porto-Baraldes/Viveka_Web/blob/main/logic/sovereign_commerce/x402_v2_mcp_http_protocol_engine.py",
+  "description": "Zero-dependency Python x402 v2 protocol engine for building and verifying HTTP payment headers and MCP JSON-RPC payment envelopes with exact rational arithmetic.",
+  "languages": [
+    "Python"
+  ],
+  "repository": "https://github.com/David-Porto-Baraldes/Viveka_Web",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/David-Porto-Baraldes/Viveka_Web"
+    },
+    {
+      "label": "Docs",
+      "url": "https://homouniversalis.ai/.well-known/x402.json"
+    }
+  ],
+  "evidence": {
+    "path": "logic/sovereign_commerce/x402_v2_mcp_http_protocol_engine.py",
+    "pattern": "def build_x402_v2_payment_challenge("
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/50",
+  "requested_by": "Cheliot"
+}
