@@ -1,0 +1,11 @@
+{
+  "id": "tokyo-futuro-facilitator",
+  "name": "Tokyo Futuro Facilitator",
+  "table": "facilitators",
+  "url": "https://tokyofuturo-facilitator.gate-server.workers.dev/",
+  "description": "x402 v2 facilitator for exact USDG payments on Robinhood Chain (eip155:4663) via EIP-3009, with no API key.",
+  "supported_url": "https://tokyofuturo-facilitator.gate-server.workers.dev/supported",
+  "api_docs_url": "https://tokyofuturo-facilitator.gate-server.workers.dev/",
+  "request": "https://github.com/x402-foundation/community-tools/issues/80",
+  "requested_by": "TokyoFuturo"
+}
