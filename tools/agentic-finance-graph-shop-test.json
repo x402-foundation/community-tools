@@ -1,0 +1,28 @@
+{
+  "id": "agentic-finance-graph-shop-test",
+  "name": "Agentic Finance Graph shop-test",
+  "table": "utilities",
+  "url": "https://github.com/AgenticFinanceGraph/agentic-finance-graph-mcp#readme",
+  "description": "Command line test for x402 sellers: sends invalid payments and requests without a payment to your own paid route and reports which ones it accepts",
+  "languages": [
+    "JavaScript"
+  ],
+  "repository": "https://github.com/AgenticFinanceGraph/agentic-finance-graph-mcp",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/AgenticFinanceGraph/agentic-finance-graph-mcp"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/agentic-finance-graph"
+    }
+  ],
+  "evidence": {
+    "path": "bin/shop-test.mjs",
+    "pattern": "? { x402Version: t.v"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/76",
+  "requested_by": "AgenticFinanceGraph"
+}
