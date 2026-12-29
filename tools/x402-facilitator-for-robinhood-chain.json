@@ -1,0 +1,24 @@
+{
+  "id": "x402-facilitator-for-robinhood-chain",
+  "name": "x402 facilitator for Robinhood Chain",
+  "table": "utilities",
+  "url": "https://github.com/MadeOnSol/x402-facilitator-robinhood-chain/blob/main/README.md",
+  "description": "Self-hosted facilitator server that verifies and settles exact USDG payments on Robinhood Chain (eip155:4663) with EIP-3009",
+  "languages": [
+    "JavaScript"
+  ],
+  "repository": "https://github.com/MadeOnSol/x402-facilitator-robinhood-chain",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/MadeOnSol/x402-facilitator-robinhood-chain"
+    }
+  ],
+  "evidence": {
+    "path": "src/facilitator.mjs",
+    "pattern": "kinds: [{ x402Version: 2, scheme: \"exact\", network: X402_NETWORK }]"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/90",
+  "requested_by": "LamboPoewert"
+}
