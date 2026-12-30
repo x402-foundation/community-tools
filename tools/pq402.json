@@ -1,0 +1,33 @@
+{
+  "id": "pq402",
+  "name": "PQ402",
+  "table": "sdks",
+  "url": "https://pq402.com/docs",
+  "description": "Solana SDK for x402 payments: its paywall can accept, and its client can pay, the standard `exact` scheme on Solana, next to PQ402's own payments with ML-DSA signatures.",
+  "languages": [
+    "TypeScript",
+    "Rust"
+  ],
+  "repository": "https://github.com/pq402/pq402",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/pq402/pq402"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/@pq402xyz/sdk"
+    },
+    {
+      "label": "crates.io",
+      "url": "https://crates.io/crates/pq402-wire"
+    }
+  ],
+  "evidence": {
+    "path": "packages/sdk/src/exact/seller.ts",
+    "pattern": "export function standardExact(options: StandardExactOptions): ExactSeller {"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/107",
+  "requested_by": "pq402-core"
+}
