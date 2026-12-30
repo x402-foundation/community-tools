@@ -1,0 +1,29 @@
+{
+  "id": "solguard-x402-mcp-clearance-firewall",
+  "name": "SolGuard x402 MCP & Clearance Firewall",
+  "table": "utilities",
+  "url": "https://github.com/leesinho52-spec/multihopper-solana-router/tree/main/solguard-devnet-mcp",
+  "description": "Fail-closed Solana Devnet v0 pre-flight, x402 terms-pinning, split-payout audit, and HTTP spend-clearance oracle MCP server.",
+  "languages": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "repository": "https://github.com/leesinho52-spec/multihopper-solana-router",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/leesinho52-spec/multihopper-solana-router"
+    },
+    {
+      "label": "README",
+      "url": "https://github.com/leesinho52-spec/multihopper-solana-router/blob/main/solguard-devnet-mcp/README.md"
+    }
+  ],
+  "evidence": {
+    "path": "solguard-devnet-mcp/src/x402_http_guard.mjs",
+    "pattern": "sanitizeX402HeaderValue"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/103",
+  "requested_by": "leesinho52-spec"
+}
