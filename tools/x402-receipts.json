@@ -1,0 +1,28 @@
+{
+  "id": "x402-receipts",
+  "name": "x402-receipts",
+  "table": "interoperable-extensions",
+  "url": "https://github.com/StelarDigital/x402-receipts/blob/main/SPEC.md",
+  "description": "TypeScript library that builds, signs and verifies receipts binding an x402 payment to hashes of the request and the response, with helpers that write and read them at `extensions[\"delivery-receipt\"]`.",
+  "languages": [
+    "TypeScript"
+  ],
+  "repository": "https://github.com/StelarDigital/x402-receipts",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/StelarDigital/x402-receipts"
+    },
+    {
+      "label": "Conformance vectors",
+      "url": "https://github.com/StelarDigital/x402-receipts/blob/main/vectors/VECTORS.md"
+    }
+  ],
+  "evidence": {
+    "path": "src/extension.ts",
+    "pattern": "DELIVERY_RECEIPT_EXTENSION_KEY"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/114",
+  "requested_by": "StelarDigital"
+}
