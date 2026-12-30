@@ -1,0 +1,36 @@
+{
+  "id": "aether-chain-client",
+  "name": "aether-chain-client",
+  "table": "sdks",
+  "url": "https://github.com/whoyoujoshin/aether/tree/main/clients/ts#readme",
+  "description": "A TypeScript client for the Aether chain that adds x402 v2 payments on cosmos:aether-1 to the @x402 client libraries and also reads chain data and the service directory.",
+  "languages": [
+    "TypeScript"
+  ],
+  "repository": "https://github.com/whoyoujoshin/aether",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/whoyoujoshin/aether"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/aether-chain-client"
+    },
+    {
+      "label": "x402 docs",
+      "url": "https://github.com/whoyoujoshin/aether/blob/main/docs/X402.md"
+    },
+    {
+      "label": "Integration file",
+      "url": "https://github.com/whoyoujoshin/aether/blob/main/clients/ts/src/x402.ts"
+    }
+  ],
+  "evidence": {
+    "path": "clients/ts/src/x402.ts",
+    "pattern": "export class ExactAetherScheme {"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/105",
+  "requested_by": "whoyoujoshin"
+}
