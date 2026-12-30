@@ -1,0 +1,24 @@
+{
+  "id": "relayshield-x402-guard",
+  "name": "RelayShield x402 Guard",
+  "table": "utilities",
+  "url": "https://github.com/relayshield/relayshield-firewall/tree/main/x402-guard",
+  "description": "Local pre-payment guard checking amount, payee, network, asset, host, expiry, replay before x402 agent pays.",
+  "languages": [
+    "Python"
+  ],
+  "repository": "https://github.com/relayshield/relayshield-firewall",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/relayshield/relayshield-firewall"
+    }
+  ],
+  "evidence": {
+    "path": "x402-guard/guard.py",
+    "pattern": "replay_nonce: nonce has already been used"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/98",
+  "requested_by": "nzdsf2-gif"
+}
