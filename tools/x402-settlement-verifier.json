@@ -1,0 +1,28 @@
+{
+  "id": "x402-settlement-verifier",
+  "name": "x402-settlement-verifier",
+  "table": "utilities",
+  "url": "https://github.com/biubrave/x402-settlement-verifier#readme",
+  "description": "Checks whether a Base or Base Sepolia x402 payment matches a finalized Circle USDC transfer using public RPC observations.",
+  "languages": [
+    "JavaScript"
+  ],
+  "repository": "https://github.com/biubrave/x402-settlement-verifier",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/biubrave/x402-settlement-verifier"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/x402-settlement-verifier"
+    }
+  ],
+  "evidence": {
+    "path": "src/x402-settlement.mjs",
+    "pattern": "decodePaymentResponse(input.paymentResponse)"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/101",
+  "requested_by": "biubrave"
+}
