@@ -1,0 +1,46 @@
+{
+  "id": "paxiom-receipts-and-x402-guard",
+  "name": "Paxiom Receipts and x402 Guard",
+  "table": "utilities",
+  "url": "https://paxiom.org/receipts.html",
+  "description": "Pre-signature x402 challenge firewall, Ed25519 delivery-receipt issuer and verifier for Node, WebCrypto, Python, and paying wallets, and offline enclave attestation verifier.",
+  "languages": [
+    "JavaScript",
+    "TypeScript",
+    "Python"
+  ],
+  "repository": "https://github.com/k-luecke/paxiom-static",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/k-luecke/paxiom-static"
+    },
+    {
+      "label": "npm receipts",
+      "url": "https://www.npmjs.com/package/@paxiom/receipts"
+    },
+    {
+      "label": "npm guard",
+      "url": "https://www.npmjs.com/package/@paxiom/x402-guard"
+    },
+    {
+      "label": "PyPI receipts",
+      "url": "https://pypi.org/project/paxiom-receipts/"
+    },
+    {
+      "label": "PyPI guard",
+      "url": "https://pypi.org/project/paxiom-x402-guard/"
+    },
+    {
+      "label": "Guard docs",
+      "url": "https://paxiom.org/cloud.html"
+    }
+  ],
+  "evidence": {
+    "path": "packages/x402-guard/src/index.mjs",
+    "pattern": "export function evaluatePreSignChallenge("
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/115",
+  "requested_by": "k-luecke"
+}
