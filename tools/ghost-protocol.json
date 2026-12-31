@@ -1,0 +1,33 @@
+{
+  "id": "ghost-protocol",
+  "name": "Ghost Protocol",
+  "table": "utilities",
+  "url": "https://www.ghostprotocol.cc/inspector",
+  "description": "Pre-signing guard wrapper for x402-fetch and MCP route inspector that checks HTTP 402 payment challenges against EIP-191 signed baselines, payee continuity, and spend caps on Base.",
+  "languages": [
+    "TypeScript",
+    "JavaScript"
+  ],
+  "repository": "https://github.com/Ghost-Protocol-Infrastructure/GHOST_PROTOCOL",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Ghost-Protocol-Infrastructure/GHOST_PROTOCOL"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/@ghostgate/sdk"
+    },
+    {
+      "label": "Guide",
+      "url": "https://www.ghostprotocol.cc/guides/x402-agent-payment-security"
+    }
+  ],
+  "evidence": {
+    "path": "packages/sdk/src/guard.ts",
+    "pattern": "import { wrapFetchWithPayment, type PaymentRequirementsSelector } from \"x402-fetch\";"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/112",
+  "requested_by": "ghostprotoinfra"
+}
