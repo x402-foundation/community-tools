@@ -1,0 +1,36 @@
+{
+  "id": "x402-agnm",
+  "name": "x402-agnm",
+  "table": "utilities",
+  "url": "https://agentnuma.com/x402",
+  "description": "Open specification and zero-dependency TypeScript and Python libraries for verifying and settling direct non-custodial AGNM SPL Token TransferChecked payments over x402 v2 on Solana.",
+  "languages": [
+    "TypeScript",
+    "Python"
+  ],
+  "repository": "https://github.com/chillbillumbria/x402-agnm",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/chillbillumbria/x402-agnm"
+    },
+    {
+      "label": "Spec JSON",
+      "url": "https://agentnuma.com/x402.json"
+    },
+    {
+      "label": "Directory",
+      "url": "https://agentnuma.com/services?x402=1"
+    }
+  ],
+  "evidence": {
+    "path": "typescript/src/verify.ts",
+    "pattern": "buildAgnmPaymentRequired"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/124",
+  "requested_by": "chillbillumbria",
+  "contacts": [
+    "chillbillumbria"
+  ]
+}
