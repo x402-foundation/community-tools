@@ -145,6 +145,7 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ISSUE_NUMBER: ${{ github.event.issue.number }}
       ISSUE_TITLE: ${{ github.event.issue.title }}
+      COMMENT_ID: ${{ github.event.comment.id }}
       COMMENTER: ${{ github.event.comment.user.login }}
       ASSOCIATION: ${{ github.event.comment.author_association }}
     steps:

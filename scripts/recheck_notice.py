@@ -2,7 +2,7 @@
 """Run the check again for one listing when someone comments `/check` on its notice.
 
 Usage: recheck_notice.py
-Reads ISSUE_NUMBER, ISSUE_TITLE, COMMENTER and ASSOCIATION from the environment.
+Reads ISSUE_NUMBER, ISSUE_TITLE, COMMENT_ID, COMMENTER and ASSOCIATION from the environment.
 
 Only the listing's requester, its contacts and maintainers may trigger it; anyone
 else is ignored without a reply. The title is untrusted: the id taken from it must
@@ -11,10 +11,11 @@ match the pattern of a listing id.
 import json
 import os
 import re
+import subprocess
 import sys
 
 import check
-from gh import MAINTAINERS, ROOT, close_pull_requests, run
+from gh import MAINTAINERS, ROOT, close_pull_requests, repo, run
 
 TITLE = re.compile(r"Listing check failed: ([a-z0-9]+(?:-[a-z0-9]+)*)")
 
@@ -29,6 +30,12 @@ def main():
     allowed = {name.lower() for name in [entry.get("requested_by"), *entry.get("contacts", [])] if name}
     if os.environ["COMMENTER"].lower() not in allowed and os.environ["ASSOCIATION"] not in MAINTAINERS:
         return
+    # Shows the commenter that it was seen. Failing to react does not stop the check.
+    comment = int(os.environ["COMMENT_ID"])
+    try:
+        run("gh", "api", f"repos/{repo()}/issues/comments/{comment}/reactions", "-f", "content=eyes", "--silent")
+    except subprocess.CalledProcessError:
+        print("Could not react to the comment.")
     if not entry:
         run("gh", "issue", "comment", issue, "--body", "This notice does not belong to a current listing.")
         return
