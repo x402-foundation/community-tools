@@ -1,0 +1,11 @@
+{
+  "id": "provian",
+  "name": "Provian",
+  "table": "facilitators",
+  "url": "https://github.com/LongevityManiac/provian/tree/master/provian-facilitator",
+  "description": "Verifies and settles x402 v2 exact USDC payments on Base and Solana without an API key.",
+  "supported_url": "https://facilitator.provian.ai/supported",
+  "api_docs_url": "https://github.com/LongevityManiac/provian/blob/master/provian-facilitator/README.md#endpoints",
+  "request": "https://github.com/x402-foundation/community-tools/issues/55",
+  "requested_by": "LongevityManiac"
+}
