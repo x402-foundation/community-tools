@@ -1,0 +1,24 @@
+{
+  "id": "homo-universalis-x402-eip-3009-verifier",
+  "name": "Homo Universalis x402 EIP-3009 Verifier",
+  "table": "sdks",
+  "url": "https://github.com/Cheliot/homouniversalis-verification-cores/blob/main/logic/crypto/x402_eip3009_v2_verifier_sdk.py",
+  "description": "Pure-Python standard-library x402 v2 SDK for signing and offline secp256k1 ecrecover verification of EVM EIP-3009 TransferWithAuthorization Base USDC payment payloads and headers.",
+  "languages": [
+    "Python"
+  ],
+  "repository": "https://github.com/Cheliot/homouniversalis-verification-cores",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Cheliot/homouniversalis-verification-cores"
+    }
+  ],
+  "evidence": {
+    "path": "logic/crypto/x402_eip3009_v2_verifier_sdk.py",
+    "pattern": "def create_x402_v2_eip3009_payment_payload("
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/120",
+  "requested_by": "Cheliot"
+}
