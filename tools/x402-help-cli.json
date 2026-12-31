@@ -1,0 +1,28 @@
+{
+  "id": "x402-help-cli",
+  "name": "x402.help CLI",
+  "table": "utilities",
+  "url": "https://x402.help",
+  "description": "Standalone Node.js CLI and library that audits x402 v2 PAYMENT-REQUIRED headers, checks CAIP-2 offers, EIP-712 domains, and 8,190-byte header limits, and renders local SVG compliance badges.",
+  "languages": [
+    "JavaScript"
+  ],
+  "repository": "https://github.com/TheArkofTech/x402-help",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/TheArkofTech/x402-help"
+    },
+    {
+      "label": "Documentation",
+      "url": "https://github.com/TheArkofTech/x402-help#readme"
+    }
+  ],
+  "evidence": {
+    "path": "src/auditor.mjs",
+    "pattern": "headers.get('payment-required')"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/126",
+  "requested_by": "TheArkofTech"
+}
