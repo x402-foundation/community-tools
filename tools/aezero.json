@@ -1,0 +1,28 @@
+{
+  "id": "aezero",
+  "name": "AEZERO",
+  "table": "interoperable-extensions",
+  "url": "https://github.com/kiselevby/aezero",
+  "description": "Adds an operator-signed spending mandate and signed receipts to x402 payments, with a client and payee for `exact` (EIP-3009) on Base Sepolia; pre-release, test networks only, not audited.",
+  "languages": [
+    "JavaScript"
+  ],
+  "repository": "https://github.com/kiselevby/aezero",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/kiselevby/aezero"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/aezero"
+    }
+  ],
+  "evidence": {
+    "path": "ref/net/x402.js",
+    "pattern": "extensions: { aezero:"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/130",
+  "requested_by": "kiselevby"
+}
