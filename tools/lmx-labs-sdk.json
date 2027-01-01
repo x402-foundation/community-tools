@@ -1,0 +1,28 @@
+{
+  "id": "lmx-labs-sdk",
+  "name": "LMX Labs SDK",
+  "table": "utilities",
+  "url": "https://lmxlabs.app/docs/check-before-paying",
+  "description": "Spend caps, host allow and deny lists, and price-change checks before an x402 client signs, plus an LMX Labs endpoint lookup that is on by default and can be turned off",
+  "languages": [
+    "TypeScript"
+  ],
+  "repository": "https://github.com/LMXLabs/lmx-labs-sdk",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/LMXLabs/lmx-labs-sdk"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/@lmx.labs/sdk"
+    }
+  ],
+  "evidence": {
+    "path": "packages/sdk/src/hook.ts",
+    "pattern": "client.onBeforePaymentCreation(async (context) => {"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/134",
+  "requested_by": "johnny-lineen"
+}
