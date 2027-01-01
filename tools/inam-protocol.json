@@ -1,0 +1,33 @@
+{
+  "id": "inam-protocol",
+  "name": "INAM Protocol",
+  "table": "interoperable-extensions",
+  "url": "https://inamprotocol.org",
+  "description": "Names the seller's INAM ID in a 402's `extensions`, and gives the client a local function that refuses a `payTo` the ID has not proved.",
+  "languages": [
+    "TypeScript",
+    "Python"
+  ],
+  "repository": "https://github.com/inamprotocol/inam-protocol",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/inamprotocol/inam-protocol"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/inamprotocol"
+    },
+    {
+      "label": "PyPI",
+      "url": "https://pypi.org/project/inamprotocol/"
+    }
+  ],
+  "evidence": {
+    "path": "sdk-js/src/x402.ts",
+    "pattern": "[INAM_X402_EXTENSION]: {"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/132",
+  "requested_by": "hheskihoran"
+}
