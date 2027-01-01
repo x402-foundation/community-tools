@@ -1,0 +1,28 @@
+{
+  "id": "vet402-local-spend-rules",
+  "name": "vet402 local spend rules",
+  "table": "utilities",
+  "url": "https://github.com/vet402/vet402/tree/main/examples/local-spend-rules",
+  "description": "Client hook that checks an x402 payment against a local rules file (amount per payment and per day, payments per hour, per host, denied `payTo`) and cancels it before signing when a rule is exceeded.",
+  "languages": [
+    "TypeScript"
+  ],
+  "repository": "https://github.com/vet402/vet402",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/vet402/vet402"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/@vet402/sdk"
+    }
+  ],
+  "evidence": {
+    "path": "examples/local-spend-rules/src/hook.ts",
+    "pattern": "client.onBeforePaymentCreation("
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/128",
+  "requested_by": "kzmttkc"
+}
