@@ -1,0 +1,24 @@
+{
+  "id": "mcp-x402-pack1",
+  "name": "mcp-x402-pack1",
+  "table": "utilities",
+  "url": "https://github.com/rogzd7dev/mcp-x402-pack1#readme",
+  "description": "Offline-first Python prototype MCP server that gates tool calls behind x402-style payment headers with mock payment verification and no real on-chain settlement, not intended for production (MIT).",
+  "languages": [
+    "Python"
+  ],
+  "repository": "https://github.com/rogzd7dev/mcp-x402-pack1",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/rogzd7dev/mcp-x402-pack1"
+    }
+  ],
+  "evidence": {
+    "path": "mcpx402/server.py",
+    "pattern": "return 402, payment_required_payload(path, price)"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/95",
+  "requested_by": "rogzd7dev"
+}
