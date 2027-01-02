@@ -1,0 +1,32 @@
+{
+  "id": "vet402-lint-and-audit",
+  "name": "vet402 lint and audit",
+  "table": "utilities",
+  "url": "https://github.com/vet402/vet402/blob/main/docs/seller-ci.md",
+  "description": "Command-line checks for x402 sellers: `lint` sends one unpaid request and reads the 402 response, and `audit` scans the server code on disk for payment mistakes.",
+  "languages": [
+    "TypeScript"
+  ],
+  "repository": "https://github.com/vet402/vet402",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/vet402/vet402"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/vet402"
+    },
+    {
+      "label": "GitHub Actions example",
+      "url": "https://github.com/vet402/vet402/tree/main/examples/seller-ci"
+    }
+  ],
+  "evidence": {
+    "path": "packages/sdk/src/seller-lint.ts",
+    "pattern": "headers.get(\"payment-required\")"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/118",
+  "requested_by": "kzmttkc"
+}
