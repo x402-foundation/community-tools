@@ -1,0 +1,32 @@
+{
+  "id": "proof402-apix402data-verify",
+  "name": "Proof402 (apix402data-verify)",
+  "table": "utilities",
+  "url": "https://apix402data.com",
+  "description": "Proof402 (apix402data-verify) is an open-source CLI and JavaScript module that verifies Ed25519 signatures and canonical SHA-256 payload hashes on X-x402-Proof receipts, refund records, refusal logs, and seller records offline against a local JWKS file.",
+  "languages": [
+    "JavaScript"
+  ],
+  "repository": "https://github.com/CoachyBit/apix402data-mcp",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/CoachyBit/apix402data-mcp"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/apix402data-mcp"
+    },
+    {
+      "label": "Release v6.1.7",
+      "url": "https://github.com/CoachyBit/apix402data-mcp/releases/tag/v6.1.7"
+    }
+  ],
+  "evidence": {
+    "path": "bin/verify.mjs",
+    "pattern": "export const RECEIPT = \"x402-receipt+jwt\";"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/92",
+  "requested_by": "CoachyBit"
+}
