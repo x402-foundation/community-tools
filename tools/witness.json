@@ -1,0 +1,29 @@
+{
+  "id": "witness",
+  "name": "WITNESS",
+  "table": "interoperable-extensions",
+  "url": "https://0xelligator.github.io/witness/",
+  "description": "Checks an agent's signed receipts against the USDC payments recorded on chain and names each payment that has no receipt",
+  "languages": [
+    "Python",
+    "TypeScript"
+  ],
+  "repository": "https://github.com/0xelligator/witness",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/0xelligator/witness"
+    },
+    {
+      "label": "npm",
+      "url": "https://www.npmjs.com/package/@0xelligator/witness-verify"
+    }
+  ],
+  "evidence": {
+    "path": "src/runtime_witness/x402_rail.py",
+    "pattern": "append_payment_identifier_to_extensions(extensions"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/110",
+  "requested_by": "0xelligator"
+}
