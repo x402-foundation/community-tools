@@ -1,0 +1,28 @@
+{
+  "id": "agent-payment-inspector",
+  "name": "Agent Payment Inspector",
+  "table": "utilities",
+  "url": "https://inspector.mindcollective.eu",
+  "description": "Checks offline whether the payment requirements, signed payload and declared responses of one x402 v2 exact EIP-3009 payment are consistent with each other.",
+  "languages": [
+    "TypeScript"
+  ],
+  "repository": "https://github.com/Congruency-Project-Development/agent-payment-inspector",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Congruency-Project-Development/agent-payment-inspector"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Congruency-Project-Development/agent-payment-inspector"
+    }
+  ],
+  "evidence": {
+    "path": "packages/core/src/profiles/x402-v2.ts",
+    "pattern": "hasOwn(object, \"x402Version\")"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/140",
+  "requested_by": "gb368"
+}
