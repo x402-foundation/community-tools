@@ -1,0 +1,25 @@
+{
+  "id": "xanguard-x402-client",
+  "name": "xanguard-x402-client",
+  "table": "interoperable-extensions",
+  "url": "https://github.com/xanguard-tech/xanguard-x402-client#readme",
+  "description": "TypeScript and Python utilities for x402 v2 header codecs, extensions envelope propagation, auto-retry payment clients, and Express or Node HTTP payment-gating middleware.",
+  "languages": [
+    "TypeScript",
+    "Python"
+  ],
+  "repository": "https://github.com/xanguard-tech/xanguard-x402-client",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/xanguard-tech/xanguard-x402-client"
+    }
+  ],
+  "evidence": {
+    "path": "src/x402.ts",
+    "pattern": "extensions?: Record<string, unknown>;"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/136",
+  "requested_by": "nsalekz"
+}
