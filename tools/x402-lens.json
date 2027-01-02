@@ -1,0 +1,24 @@
+{
+  "id": "x402-lens",
+  "name": "x402-lens",
+  "table": "utilities",
+  "url": "https://rozenberg888.github.io/x402-lens/",
+  "description": "Structured payment events and findings that explain why an x402 v2 payment failed.",
+  "languages": [
+    "TypeScript"
+  ],
+  "repository": "https://github.com/Rozenberg888/x402-lens",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Rozenberg888/x402-lens"
+    }
+  ],
+  "evidence": {
+    "path": "packages/express/src/index.ts",
+    "pattern": "paymentMiddlewareFromHTTPServer"
+  },
+  "depends_on_vendor_service": false,
+  "request": "https://github.com/x402-foundation/community-tools/issues/138",
+  "requested_by": "Rozenberg888"
+}
