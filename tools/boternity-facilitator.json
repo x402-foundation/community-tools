@@ -1,0 +1,11 @@
+{
+  "id": "boternity-facilitator",
+  "name": "BOTERNITY Facilitator",
+  "table": "facilitators",
+  "url": "https://boternity.com/facilitator",
+  "description": "Hosted, non-custodial facilitator that verifies and settles exact payments in USDC and EURC on Base and Solana, for x402 v1 and v2, with Base Sepolia and Solana Devnet for testing; requires a self-service API key.",
+  "supported_url": "https://boternity.com/facilitator/supported",
+  "api_docs_url": "https://boternity.com/facilitator",
+  "request": "https://github.com/x402-foundation/community-tools/issues/67",
+  "requested_by": "botcraftmarket"
+}
